@@ -19,6 +19,7 @@ return new class extends Migration
             $table->integer('duration_days');
             $table->integer('daily_message_limit');
             $table->integer('level')->default(1);
+            $table->string('description');
             $table->boolean('is_active')->default(true);
             $table->timestamps();
         });
